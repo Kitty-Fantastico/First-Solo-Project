@@ -128,9 +128,7 @@ button{
 /* Header */
 
 .header{
-  height: 24vh;
-  background-color: #f8f8f8;
-  padding-bottom: 24vh;
+ height: 80vh;
 }
 
 .header__row{
